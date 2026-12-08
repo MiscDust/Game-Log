@@ -6,13 +6,16 @@ Node.js · Express 5 · EJS · MongoDB(Mongoose) · Vercel
 
 ## 실행
 
-Node.js 22 이상이 필요하다.
+Node.js 26.x와 MongoDB(로컬 또는 Atlas)가 필요하다.
 
 ```bash
-npm install
-cp .env.example .env   
-npm run dev            # http://localhost:3000, 파일을 고치면 자동 재시작
+npm ci
+cp .env.example .env
 ```
+
+Windows PowerShell에서는 파일을 복사할 때 `Copy-Item .env.example .env`를 사용한다.
+
+`.env`에 `MONGODB_URI`와 `SESSION_SECRET`을 설정한 뒤 `npm run dev`로 실행한다. 기본 접속 주소는 `http://localhost:3000`이다. IGDB 검색에는 `TWITCH_CLIENT_ID`와 `TWITCH_CLIENT_SECRET`이, Steam API 호출에는 `STEAM_API_KEY`가 필요하다.
 
 | 명령 | 하는 일 |
 |---|---|
