@@ -22,7 +22,7 @@ function readText(value) {
 }
 
 // 폼 본문을 읽는다. 평점은 사용자가 고른 글자 그대로 둔다
-function readReviewForm(body) {
+function readReviewForm(body = {}) {
   return {
     rating: readText(body.rating),
     body: readText(body.body),

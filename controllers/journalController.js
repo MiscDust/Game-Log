@@ -58,7 +58,7 @@ function parsePlayedOn(text) {
 }
 
 // 폼 본문을 읽는다. 날짜를 비워 보내면 오늘로 본다
-function readEntryForm(body) {
+function readEntryForm(body = {}) {
   let playedOn = readText(body.playedOn);
   if (playedOn === "") {
     playedOn = getTodayText();
